@@ -21,9 +21,6 @@ class FluentPlugin(p.SingletonPlugin):
             'fluent_form_languages': helpers.fluent_form_languages,
             'fluent_form_label': helpers.fluent_form_label,
         }
-        if 'truncate' not in h:
-            from ckan.lib.helpers import truncate
-            template_helpers['truncate'] = truncate
         return template_helpers
 
     def get_validators(self):
